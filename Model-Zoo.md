@@ -48,7 +48,7 @@ More info on downloading, converting, and submitting models can be found on the 
 
 | Name | Type | Dataset | Caffe Model | Caffe2 Model |
 |------|------|---------|-------------|--------------|
-| [Flickr Style](https://gist.github.com/sergeyk/034c6ac3865563b69e60) | image style | CaffeNet | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c1.png)](http://dl.caffe.berkeleyvision.org/finetune_flickr_style.caffemodel) | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c1.png)](https://github.com/caffe2/models/tree/master/finetune_flickr_style) |
+| [Flickr Style](https://gist.github.com/sergeyk/034c6ac3865563b69e60) | image style | CaffeNet | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c1.png)](http://dl.caffe.berkeleyvision.org/finetune_flickr_style.caffemodel) | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c2.png)](https://github.com/caffe2/models/tree/master/finetune_flickr_style) |
 
 ### Faces
 
