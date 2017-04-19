@@ -1,4 +1,4 @@
-More info on downloading, converting, and submitting models can be found on the [main documentation website](http://betadocs.caffe2.ai). If you are already a Caffe2 contributor, feel free to modify this wiki and add models.
+More info on downloading, converting, and submitting models can be found on the [main documentation website](http://caffe2.ai/docs). If you are already a Caffe2 contributor, feel free to modify this wiki and add models.
 
 ### Image Classification
 
