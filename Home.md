@@ -1,7 +1,7 @@
 Caffe2 is a lightweight, modular, and scalable deep learning framework. Building on the original [Caffe](caffe.berkeleyvision.org), Caffe2 is designed with expression, speed, and modularity in mind.
 
 ## News and Events
-2017-06-30: [Caffe2 research award competition request for proposals](https://research.fb.com/programs/research-awards/proposals/caffe2-request-for-proposals/)
+* 2017-06-30: [Caffe2 research award competition request for proposals](https://research.fb.com/programs/research-awards/proposals/caffe2-request-for-proposals/)
 
 ## Caffe2 Documentation
 
