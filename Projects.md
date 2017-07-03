@@ -7,3 +7,4 @@ This area is highlight and organize various Caffe2 projects and demos. If you've
 | Project Title | Description | Demo Link |
 |---------------|-------------|-----------|
 | [AI Camera](https://github.com/bwasti/AICamera) | Object detection with Squeezenet model | |
+| [Caffe2-iOS](https://github.com/KleinYuan/Caffe2-iOS) | Static & real-time image classifiers | |
