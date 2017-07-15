@@ -6,9 +6,8 @@ Caffe2 is a lightweight, modular, and scalable deep learning framework. Building
 
 ## Past Talks & Events
 * 2017-05-31: [Caffe2 Meetup in Santa Clara](https://www.meetup.com/Caffe2-Bay-Area/events/239836290/) - [Video recordings](https://www.youtube.com/channel/UCZH-5XLi__EshYGFOqnL-vA)
-* 2017-05-09: GTC 2017 - Caffe2 Talk - [Video](http://on-demand.gputechconf.com/gtc/2017/video/s7601-yangqing-jia-caffe2-a-new-lightweight-modular-and-scalable-deep-learning-framework.mp4)
-[Slides](http://on-demand.gputechconf.com/gtc/2017/presentation/s7601_Yangqing-Jia_NewLightweightDL.pdf)
-* 2017-04-19: [Caffe2: Delivering Real-Time AI In the Palm of Your Hand](https://developers.facebook.com/videos/f8-2017/delivering-real-time-ai-in-the-palm-of-your-hand/)
+* 2017-05-09: Caffe2 Talk at GTC 2017 - [Video](http://on-demand.gputechconf.com/gtc/2017/video/s7601-yangqing-jia-caffe2-a-new-lightweight-modular-and-scalable-deep-learning-framework.mp4) | [Slides](http://on-demand.gputechconf.com/gtc/2017/presentation/s7601_Yangqing-Jia_NewLightweightDL.pdf)
+* 2017-04-19: Caffe2 talk at F8 2017 - [Delivering Real-Time AI In the Palm of Your Hand](https://developers.facebook.com/videos/f8-2017/delivering-real-time-ai-in-the-palm-of-your-hand/) 
 
 ## Caffe2 Documentation
 
