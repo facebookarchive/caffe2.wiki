@@ -2,7 +2,7 @@ Caffe2 is a lightweight, modular, and scalable deep learning framework. Building
 
 ## News & Upcoming Events
 * 2017-07-24: [Caffe2 Meetup in Hawaii](https://www.eventbrite.com/e/caffe2-meetup-in-hawaii-registration-36014275668)
-* 2017-06-30: [Caffe2 research award competition request for proposals](https://research.fb.com/programs/research-awards/proposals/caffe2-request-for-proposals/)
+* 2017-06-30: [Caffe2 research award competition request for proposals](https://research.fb.com/programs/research-awards/proposals/caffe2-rfp/)
 
 ## Past Talks & Events
 * 2017-05-31: [Caffe2 Meetup in Santa Clara](https://www.meetup.com/Caffe2-Bay-Area/events/239836290/) - [Video recordings](https://www.youtube.com/channel/UCZH-5XLi__EshYGFOqnL-vA)
