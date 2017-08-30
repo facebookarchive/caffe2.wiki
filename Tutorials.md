@@ -14,18 +14,24 @@ Example scripts can be found in [/caffe2/python/examples](https://github.com/caf
 ## C++ Tutorials
 You can find a [C++ starter tutorial on the Caffe2 website](https://caffe2.ai/docs/cplusplus_tutorial.html). 
 
-Also, kudos to @leonardvandriel who has [translated the Caffe2 Python tutorials to C++](https://github.com/leonardvandriel/caffe2_cpp_tutorial) as well as ported over [DeepDream](https://github.com/leonardvandriel/caffe2_cpp_tutorial#deep-dream) to Caffe2. 
+Also, kudos to @leonardvandriel who has [translated the Caffe2 Python tutorials to C++](https://github.com/leonardvandriel/caffe2_cpp_tutorial) as well as ported [DeepDream](https://github.com/leonardvandriel/caffe2_cpp_tutorial#deep-dream) to Caffe2. 
 
 # Latest Tutorials
 
 | Name | Type | 
 |------|------|
+| [AI Camera](https://caffe2.ai/docs/AI-Camera-demo-android.html) | demo project |
 | [Basics](https://github.com/caffe2/caffe2/blob/master/caffe2/python/tutorials/Basics.ipynb) | IPython |
-| [Toy Regression](https://github.com/caffe2/caffe2/blob/master/caffe2/python/tutorials/Toy_Regression.ipynb) | IPython |
+| [Brew](https://caffe2.ai/docs/brew.html) | programming guide |
+| [Caffe to Caffe2](https://caffe2.ai/docs/caffe-migration.html#caffe-to-caffe2) | example |
+| [Create Your Own Dataset (Iris example)](https://github.com/caffe2/caffe2/blob/master/caffe2/python/tutorials/create_your_own_dataset.ipynb) | IPython |
+| [Custom Operators](https://caffe2.ai/docs/custom-operators.html) | programming guide |
+| [Getting Started with C++](https://caffe2.ai/docs/cplusplus_tutorial.html) | walkthrough |
 | [Image Pre-Processing](https://github.com/caffe2/caffe2/blob/master/caffe2/python/tutorials/Image_Pre-Processing_Pipeline.ipynb) | IPython |
 | [Loading Pre-Trained Models](https://github.com/caffe2/caffe2/blob/master/caffe2/python/tutorials/Loading_Pretrained_Models.ipynb) | IPython |
 | [MNIST](https://github.com/caffe2/caffe2/blob/master/caffe2/python/tutorials/MNIST.ipynb) | IPython |
 | [MNIST Dataset & Databases](https://github.com/caffe2/caffe2/blob/master/caffe2/python/tutorials/MNIST_Dataset_and_Databases.ipynb) | IPython |
 | [Multi-GPU Training (ImageNet example)](https://github.com/caffe2/caffe2/blob/master/caffe2/python/tutorials/Multi-GPU_Training.ipynb) | IPython |
-| [Create Your Own Dataset (Iris example)](https://github.com/caffe2/caffe2/blob/master/caffe2/python/tutorials/create_your_own_dataset.ipynb) | IPython |
- 
+| [RNNs and LSTM Networks](https://caffe2.ai/docs/RNNs-and-LSTM-networks.html) | walkthrough |
+| [Synchronous SGD](https://caffe2.ai/docs/SynchronousSGD.html) | programming guide |
+| [Toy Regression](https://github.com/caffe2/caffe2/blob/master/caffe2/python/tutorials/Toy_Regression.ipynb) | IPython |
