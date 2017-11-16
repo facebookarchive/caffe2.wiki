@@ -53,7 +53,7 @@ More info on downloading, converting, and submitting models can be found on the 
 ### Style Transfer
 | Name | Type | Dataset | Caffe Model | Caffe2 Model |
 |------|------|---------|-------------|--------------|
-| Crayon | | | | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c2.png)]() |
+| Crayon | | | | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c2.png)](https://github.com/caffe2/models/tree/master/style_tranfer) |
 
 ### Faces
 
