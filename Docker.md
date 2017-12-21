@@ -18,7 +18,7 @@ A container is created for every commit to Caffe2, for a variety of configuratio
 
 * **Q: How do I run Jupyter?**
 
-  **A:** Make sure to enable port forwarding by adding `--port 8080` (for example) to your `docker run` command.
+  **A:** Enable port forwarding by adding `--port 8080` (for example) to your `docker run` command.
      
      Figure out the IP address of the container (see above). Then run:
 
