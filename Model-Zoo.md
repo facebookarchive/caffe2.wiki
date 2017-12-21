@@ -67,6 +67,7 @@ More info on downloading, converting, and submitting models can be found on the 
 | [Pose-Aware CNN Models (PAMs)](http://goo.gl/forms/NK6adyd7DFJhlmHG2) | faces > recognition | CASIA WebFaces | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c1.png)](http://goo.gl/forms/NK6adyd7DFJhlmHG2) | |
 | [ResFace-101](http://www.openu.ac.il/home/hassner/projects/augmented_faces/) | faces > recognition | 3D Augmented CASIA | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c1.png)](http://www.openu.ac.il/home/hassner/projects/augmented_faces/) | |
 | [ResNet-101 for regressing 3DMMs](http://www.openu.ac.il/home/hassner/projects/CNN3DMM/) | faces > recognition, 3D shape and texture | 3DMMs on CASIA | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c1.png)](http://www.openu.ac.il/home/hassner/projects/CNN3DMM/) | |
+| [Age Estimation Using Ranking-CNN](https://github.com/RankingCNN/Using-Ranking-CNN-for-Age-Estimation) | faces > age | MORPH Database | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c1.png)](https://github.com/RankingCNN/Using-Ranking-CNN-for-Age-Estimation) | |
 
 ### Video Processing
 
