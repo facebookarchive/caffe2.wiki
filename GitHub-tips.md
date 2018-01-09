@@ -5,3 +5,7 @@ See [Searching issues and pull requests](https://help.github.com/articles/search
 * Issues where @pietern is mentioned and are NOT tagged with `windows`:
 
   `is:open involves:pietern -label:windows`
+
+* Open issues without labels:
+
+  `is:open no:label`
