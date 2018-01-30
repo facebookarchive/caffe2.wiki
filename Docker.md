@@ -1,5 +1,10 @@
 A container is created for every commit to Caffe2, for a variety of configurations. You can find the full list [here](https://ci.pytorch.org/jenkins/job/caffe2-master/). You can use these containers directly, for example to test your code with a new Caffe2 feature, or to debug an issue.
 
+For the following build environments, we build and push a container to DockerHub for every commit to master:
+* py2-gcc5-ubuntu16.04 (tagged `snapshot-py2-gcc5-ubuntu16.04`)
+* py2-cuda8.0-cudnn7-ubuntu16.04 (tagged `snapshot-py2-cuda8.0-cudnn7-ubuntu16.04`)
+* py2-cuda9.0-cudnn7-ubuntu16.04 (tagged `snapshot-py2-cuda9.0-cudnn7-ubuntu16.04`)
+
 # FAQ
 
 * **Q: How can I run GDB inside a container?**
