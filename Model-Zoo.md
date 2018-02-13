@@ -1,10 +1,12 @@
-More info on downloading, converting, and submitting models can be found on the [main documentation website](http://caffe2.ai/docs). If you are already a Caffe2 contributor, feel free to modify this wiki and add models.
+All models are in the [Caffe2 model zoo GitHub repository](https://github.com/caffe2/models/).
+
+More info on downloading, converting, and submitting models can be found on the [main documentation website](http://caffe2.ai/docs).
 
 ### Image Classification
 
 | Name | Type | Dataset | Caffe Model | Caffe2 Model |
 |------|------|---------|-------------|--------------|
-| [Squeezenet](https://github.com/caffe2/models/tree/master/squeezenet) | image classification | ImageNet > AlexNet |  | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c2.png)](https://github.com/caffe2/models/tree/master/squeezenet) |
+| [SqueezeNet](https://github.com/caffe2/models/tree/master/squeezenet) | image classification | ImageNet > AlexNet |  | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c2.png)](https://github.com/caffe2/models/tree/master/squeezenet) |
 | [BVLC AlexNet](https://github.com/BVLC/caffe/tree/master/models/bvlc_alexnet) | image classification | ImageNet > AlexNet | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c1.png)](http://dl.caffe.berkeleyvision.org/bvlc_alexnet.caffemodel) | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c2.png)](https://github.com/caffe2/models/tree/master/bvlc_alexnet) |
 | [BVLC CaffeNet Model](https://github.com/BVLC/caffe/blob/80f44100e19fd371ff55beb3ec2ad5919fb6ac43/models/bvlc_reference_caffenet/readme.md) | image classification | ImageNet > AlexNet | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c1.png)](http://dl.caffe.berkeleyvision.org/bvlc_reference_caffenet.caffemodel) | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c2.png)](https://github.com/caffe2/models/tree/master/bvlc_reference_caffenet) |
 | [BVLC GoogleNet Model](https://github.com/BVLC/caffe/blob/80f44100e19fd371ff55beb3ec2ad5919fb6ac43/models/bvlc_googlenet/readme.md) | image classification | ILSVRC 2014 > GoogleNet/Inception | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c1.png)](http://dl.caffe.berkeleyvision.org/bvlc_googlenet.caffemodel) | [![caffemodel](https://github.com/caffe2/caffe2/blob/gh-pages/static/images/download-c2.png)](https://github.com/caffe2/models/tree/master/bvlc_googlenet) |
