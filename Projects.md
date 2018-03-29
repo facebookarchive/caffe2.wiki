@@ -6,10 +6,10 @@ This page shows various Caffe2 projects and demos. If you've been working on a C
 
 | Project Title | Description | 
 |---------------|-------------|
-| [AI Camera on Android](https://github.com/bwasti/AICamera) | Object detection with Squeezenet model |
+| [AI Camera on Android](https://github.com/caffe2/AICamera) | Object detection with Squeezenet model |
 | [Caffe2 on iOS – Deep Learning Tutorial](http://jamesonquave.com/blog/caffe2-on-ios-deep-learning-tutorial/) | Object detection with Squeezenet model |
 | [Caffe2-iOS](https://github.com/KleinYuan/Caffe2-iOS) | Static & real-time image classifiers | |
-| [Style Transfer on Android](https://github.com/goldsborough/AICamera-Style-Transfer) | Neural style transfer on Android phone | 
+| [Style Transfer on Android](https://github.com/caffe2/AICamera-Style-Transfer) | Neural style transfer on Android phone | 
 
 
 
