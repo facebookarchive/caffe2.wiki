@@ -22,5 +22,5 @@ Caffe2 is a lightweight, modular, and scalable deep learning framework. Building
 
 ## Resources
 
-* [Model Zoo](https://github.com/caffe2/caffe2/wiki/Model-Zoo)
+* [Model Zoo](https://github.com/caffe2/models/)
 * [Datasets](http://caffe2.ai/docs/datasets.html)
